@@ -1,0 +1,11 @@
+Generate a playwright test for the following scenario:
+1.Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2.Enter username as 'Admin'
+3.Enter password as 'admin123'
+4.Click on "login".
+5.Click on "PIM" which is present on left panel.
+  Wait for page to load completely.
+6.Verify "Employee Information" is present along with "search" button.
+7. Type "Abbie  Goyette" in employee name field and wait.
+8.Click the "Abbie  Goyette" appears in the dropdown and click on "search" button.
+9.Close thr browser.

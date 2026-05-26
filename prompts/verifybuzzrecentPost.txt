@@ -1,0 +1,11 @@
+Generate a playwright test for the following scenario:
+1.Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2.Enter username as 'Admin'
+3.Enter password as 'admin123'
+4.Click on "login".
+5.Click on "buzz" which is present on left panel in the last.
+  Wait for page to load completely.
+6.Click on "what's on your mind?" and type "congratulation to me.I am learning zero code AI tests".
+7.Click on "post" and wait for few seconds.
+8.Click on "Most Recent Posts".Text that we posted should be visible on the top.
+9.Close the browser.
